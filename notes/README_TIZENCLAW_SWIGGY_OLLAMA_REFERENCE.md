@@ -423,9 +423,9 @@ curl -s 'http://192.168.29.201:9091/api/sessions?date=2026-04-09'
 
 ## Related Files
 
-- [`/root/claudeCodeTest/codex_change_all_changes.md`](/root/claudeCodeTest/codex_change_all_changes.md)
-- [`/root/claudeCodeTest/SWIGGY_MCP_README.md`](/root/claudeCodeTest/SWIGGY_MCP_README.md)
-- [`/root/claudeCodeTest/TIZENCLAW_CHANGES.md`](/root/claudeCodeTest/TIZENCLAW_CHANGES.md)
+- [`./codex_change_all_changes.md`](./codex_change_all_changes.md)
+- [`./SWIGGY_MCP_README.md`](./SWIGGY_MCP_README.md)
+- [`./TIZENCLAW_CHANGES.md`](./TIZENCLAW_CHANGES.md)
 
 ## Final Conclusion
 

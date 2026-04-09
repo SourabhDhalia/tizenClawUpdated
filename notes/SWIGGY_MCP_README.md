@@ -212,7 +212,7 @@ strings /tmp/tizenclaw.log | grep -E "MCP|ready"
 
 **Check:** `strings /tmp/tizenclaw.log | grep "tool_schema_chars"` — if `tools=7` (not ~33), the fix in `agent_core.rs` didn't apply.
 
-**Fix:** Rebuild and redeploy (see `TIZENCLAW_CHANGES.md`).
+**Fix:** Rebuild and redeploy (see [`./TIZENCLAW_CHANGES.md`](./TIZENCLAW_CHANGES.md)).
 
 ---
 
